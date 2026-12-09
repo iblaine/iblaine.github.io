@@ -15,29 +15,44 @@ layout: page
 <h2>Skills</h2>
 
 <ul class="skill-list">
-<li>General</li>
+<li>AI / ML</li>
     <ul class="skill-list">
-    <li>Agile / SCRUM / Kanban</li>
-    <li>Python / Object Oriented Programming / full-stack development</li>
-    <li>Bash / Unix</li>
-    <li>Dimensional Modeling / Kimball</li>
-    <li>AWS (EC2, EMR, SQS, Kinesis, Lambda, S3)</li>
+    <li>LLM / GenAI applications, agentic workflows, coding agents</li>
+    <li>MCP, RAG, vector search, evaluation</li>
+    <li>ML inference pipelines and data-quality monitoring</li>
     </ul>
-<li>Databases</li>
+<li>Data Platform</li>
     <ul class="skill-list">
-    <li>Hive / Pig</li>
-    <li>MySQL / Postgres</li>
-    <li>Presto</li>
-    <li>Redshift</li>
-    <li>Snowflake</li>
-    <li>Spark / PySpark</li>
-    <li>Teradata / Asterdata</li>
+    <li>Databricks, Spark / PySpark, Delta Lake, Iceberg</li>
+    <li>Airflow, dbt</li>
+    <li>Snowflake, BigQuery, PostgreSQL</li>
+    <li>Hadoop / Hive</li>
     </ul>
-<li>Tools</li>
+<li>Data Engineering</li>
     <ul class="skill-list">
-    <li>Airflow</li>
-    <li>Git</li>
-    <li>Tableau</li>
-    <li>Zuora / Salesforce / 3rd party API integrations</li>
+    <li>Batch and streaming ingestion, orchestration</li>
+    <li>Data modeling (dimensional / Kimball, medallion lakehouse)</li>
+    <li>Data contracts, data quality, lineage, governance (Amundsen)</li>
+    </ul>
+<li>Cloud and Infrastructure</li>
+    <ul class="skill-list">
+    <li>AWS, GCP, multi-region architecture</li>
+    <li>Kubernetes, Docker, Terraform, Pulumi</li>
+    <li>CI/CD, observability, SLOs</li>
+    </ul>
+<li>Full-Stack</li>
+    <ul class="skill-list">
+    <li>Python / FastAPI, SQLAlchemy, Pydantic</li>
+    <li>React / TypeScript</li>
+    <li>REST APIs, event-driven microservices</li>
+    </ul>
+<li>Languages</li>
+    <ul class="skill-list">
+    <li>Python, SQL, TypeScript, Bash</li>
+    </ul>
+<li>Leadership</li>
+    <ul class="skill-list">
+    <li>Architecture and technical roadmaps for company-wide initiatives</li>
+    <li>Cross-team design reviews, mentoring, AI office hours for 200+ engineers</li>
     </ul>
 </ul>
